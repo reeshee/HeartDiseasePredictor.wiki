@@ -1,3 +1,3 @@
 Welcome to the HeartDiseasePredictor wiki!
 
-This model uses Support Vector Machines, Linear Regression, and K-Nearest Neighbours algorithms and ranks their accuracy in predicting if a patient will suffer from heart disease based on several attributes. 
+This model uses Support Vector Machines, Linear Regression, and K-Nearest Neighbours algorithms and ranks their accuracy in predicting if a patient will suffer from heart disease based on several attributes. The [data](https://www.kaggle.com/fedesoriano/heart-failure-prediction) used for training and testing the model (along with all the information about the attributes) was obtained from Kaggle.
